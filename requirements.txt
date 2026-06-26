@@ -1,0 +1,15 @@
+# Core
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+
+# UI
+streamlit>=1.36
+plotly>=5.22
+
+# Optional / real-data paths (the demo runs without these)
+fredapi>=0.5.1      # real macro actuals from FRED (needs a free API key)
+yfinance>=0.2.40    # real price series for the FRED path
+# transformers>=4.40 # uncomment to enable the optional FinBERT news scorer
+# torch>=2.2         #   (large download; the lexicon scorer works without it)
